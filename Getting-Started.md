@@ -14,8 +14,8 @@ For outside use, you might need to setup Port Forwarding
 
 # Configuration
 
-## Coordinator
+### Coordinator
 
-## Dameon
+### Dameon
 
-## Remote node over 4G / LTE
+### Remote node over 4G / LTE
